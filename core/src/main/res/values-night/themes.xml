@@ -13,8 +13,11 @@
         <item name="colorOnSecondaryContainer">@color/on_secondary_container_dark</item>
 
         <!-- Surface -->
-        <item name="android:colorBackground">@color/neutral_1000</item>
-        <item name="colorSurface">@color/neutral_900</item>
+        <item name="android:colorBackground">@color/neutral_900</item>
+        <item name="colorSurface">@color/neutral_800</item>
+        <item name="colorSurfaceContainer">@color/neutral_800</item>
+        <item name="colorSurfaceContainerLow">@color/neutral_900</item>
+        <item name="colorSurfaceContainerHigh">@color/neutral_700</item>
     </style>
 
     <style name="ThemeOverlay.Findroid.Amoled" parent="">

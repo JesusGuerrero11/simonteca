@@ -88,7 +88,7 @@ private fun AddServerScreenLayout(state: AddServerState, onAction: (AddServerAct
     val focusRequester = remember { FocusRequester() }
     val scrollState = rememberScrollState()
 
-    var serverAddress by rememberSaveable { mutableStateOf("") }
+    var serverAddress by rememberSaveable { mutableStateOf("http://192.168.18.17:8096") }
 
     val doConnect = { onAction(AddServerAction.OnConnectClick(serverAddress)) }
 
@@ -105,7 +105,7 @@ private fun AddServerScreenLayout(state: AddServerState, onAction: (AddServerAct
                     .verticalScroll(scrollState),
         ) {
             Image(
-                painter = painterResource(id = CoreR.drawable.ic_banner),
+                painter = painterResource(id = CoreR.drawable.simonteca_banner),
                 contentDescription = null,
                 modifier = Modifier.width(250.dp).align(Alignment.CenterHorizontally),
             )

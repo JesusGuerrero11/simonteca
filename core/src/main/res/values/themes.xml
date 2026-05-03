@@ -8,33 +8,33 @@
     <!-- Base application theme. -->
     <style name="Theme.Findroid" parent="Base.Theme.Findroid" />
 
-    <style name="Base.Theme.Findroid" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.Findroid" parent="Theme.Material3.Dark.NoActionBar">
         <!-- Primary -->
-        <item name="colorPrimary">@color/primary_light</item>
-        <item name="colorOnPrimary">@android:color/white</item>
-        <item name="colorPrimaryContainer">@color/primary_container_light</item>
-        <item name="colorOnPrimaryContainer">@color/on_primary_container_light</item>
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container_dark</item>
 
         <!-- Secondary -->
-        <item name="colorSecondary">@color/secondary_light</item>
-        <item name="colorOnSecondary">@android:color/white</item>
-        <item name="colorSecondaryContainer">@color/secondary_container_light</item>
-        <item name="colorOnSecondaryContainer">@color/on_secondary_container_light</item>
+        <item name="colorSecondary">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/on_secondary_dark</item>
+        <item name="colorSecondaryContainer">@color/secondary_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container_dark</item>
 
         <!-- Surface -->
-        <item name="android:colorBackground">@color/neutral_50</item>
-        <item name="colorSurface">@color/neutral_100</item>
-        <item name="colorSurfaceContainer">?attr/colorSurface</item>
-        <item name="colorSurfaceContainerLow">?attr/colorSurface</item>
-        <item name="colorSurfaceContainerHigh">?attr/colorSurface</item>
+        <item name="android:colorBackground">@color/neutral_900</item>
+        <item name="colorSurface">@color/neutral_800</item>
+        <item name="colorSurfaceContainer">@color/neutral_800</item>
+        <item name="colorSurfaceContainerLow">@color/neutral_900</item>
+        <item name="colorSurfaceContainerHigh">@color/neutral_700</item>
 
         <!-- Error -->
         <item name="colorError">@color/red</item>
         <item name="colorOnError">@android:color/white</item>
 
         <!-- Status bar -->
-        <item name="android:statusBarColor">?attr/colorSurface</item>
-        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:statusBarColor">@color/neutral_900</item>
+        <item name="android:windowLightStatusBar">false</item>
 
         <!-- Shapes -->
         <item name="shapeAppearanceCornerExtraSmall">
@@ -46,8 +46,8 @@
         <item name="toolbarStyle">@style/Widget.Material3.Toolbar.Surface</item>
 
         <!-- Navigation bar -->
-        <item name="android:navigationBarColor">?attr/colorSurfaceContainer</item>
-        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+        <item name="android:navigationBarColor">@color/neutral_900</item>
+        <item name="android:windowLightNavigationBar">false</item>
 
         <!-- Extra -->
         <item name="elevationOverlayEnabled">false</item>

@@ -110,7 +110,7 @@ fun AboutScreen(navigateBack: () -> Unit) {
                         ) {
                             Spacer(Modifier.height(MaterialTheme.spacings.small))
                             Image(
-                                painter = painterResource(CoreR.drawable.ic_banner),
+                                painter = painterResource(CoreR.drawable.simonteca_banner),
                                 contentDescription = null,
                                 modifier = Modifier.width(240.dp),
                             )
@@ -135,7 +135,7 @@ fun AboutScreen(navigateBack: () -> Unit) {
                                     onClick = {
                                         try {
                                             uriHandler.openUri(
-                                                "https://github.com/jarnedemeulemeester/findroid"
+                                                "https://github.com/jg1321911/simonteca"
                                             )
                                         } catch (e: IllegalArgumentException) {
                                             Toast.makeText(
@@ -149,27 +149,6 @@ fun AboutScreen(navigateBack: () -> Unit) {
                                 ) {
                                     Icon(
                                         painter = painterResource(CoreR.drawable.ic_github),
-                                        contentDescription = null,
-                                    )
-                                }
-                                FilledTonalIconButton(
-                                    onClick = {
-                                        try {
-                                            uriHandler.openUri(
-                                                "https://ko-fi.com/jarnedemeulemeester"
-                                            )
-                                        } catch (e: IllegalArgumentException) {
-                                            Toast.makeText(
-                                                    context,
-                                                    e.localizedMessage,
-                                                    Toast.LENGTH_SHORT,
-                                                )
-                                                .show()
-                                        }
-                                    }
-                                ) {
-                                    Icon(
-                                        painter = painterResource(CoreR.drawable.ic_coffee),
                                         contentDescription = null,
                                     )
                                 }

@@ -56,7 +56,7 @@ private fun WelcomeScreenLayout(onAction: (WelcomeAction) -> Unit) {
             modifier = Modifier.align(Alignment.Center),
         ) {
             Icon(
-                painter = painterResource(id = R.drawable.ic_banner),
+                painter = painterResource(id = R.drawable.simonteca_banner),
                 contentDescription = null,
                 tint = Color.Unspecified,
                 modifier = Modifier.width(250.dp),

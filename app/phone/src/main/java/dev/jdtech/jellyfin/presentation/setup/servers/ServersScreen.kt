@@ -109,7 +109,7 @@ private fun ServersScreenLayout(
         ) {
             Spacer(modifier = Modifier.weight(0.2f))
             Image(
-                painter = painterResource(id = CoreR.drawable.ic_banner),
+                painter = painterResource(id = CoreR.drawable.simonteca_banner),
                 contentDescription = null,
                 modifier = Modifier.width(250.dp).align(Alignment.CenterHorizontally),
             )

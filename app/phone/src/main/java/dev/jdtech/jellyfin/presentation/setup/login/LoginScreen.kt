@@ -117,7 +117,7 @@ private fun LoginScreenLayout(
                     .verticalScroll(scrollState),
         ) {
             Image(
-                painter = painterResource(id = CoreR.drawable.ic_banner),
+                painter = painterResource(id = CoreR.drawable.simonteca_banner),
                 contentDescription = null,
                 modifier = Modifier.width(250.dp).align(Alignment.CenterHorizontally),
             )

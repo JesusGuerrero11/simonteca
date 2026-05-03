@@ -53,9 +53,9 @@ private fun WelcomeScreenLayout(onAction: (WelcomeAction) -> Unit) {
             modifier = Modifier.align(Alignment.Center).verticalScroll(rememberScrollState()),
         ) {
             Image(
-                painter = painterResource(id = CoreR.drawable.ic_banner),
+                painter = painterResource(id = CoreR.drawable.simonteca_banner),
                 contentDescription = null,
-                modifier = Modifier.width(250.dp),
+                modifier = Modifier.fillMaxWidth(0.9f),
             )
             Spacer(modifier = Modifier.height(32.dp))
             Text(
